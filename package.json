@@ -1,0 +1,18 @@
+{
+  "name": "workshop-booking-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "staff:promote": "node --env-file-if-exists=.env scripts/promote-staff.js",
+    "test": "node --env-file-if-exists=.env --test"
+  },
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "express": "5.2.1",
+    "jose": "6.2.3",
+    "mongoose": "9.11.4"
+  }
+}
